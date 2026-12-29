@@ -30,3 +30,25 @@ This financial trading application handles millions of trades, portfolio aggrega
 - If you notice clear defects—either in schema design, async handling, or logic flows—treat them as opportunities to stabilize and improve the overall system.
 
 ![async-portfolio-audit-at-scaling-abhisheksinha1506-be86 Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (Python/Shell)"]
+        UI["requirements.txt, Dockerfile"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["Portfolio, Trade, MarketData, AuditLog"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["FastAPI, PostgreSQL"]
+        Audit["[AUDIT] No automated test suite detected"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
