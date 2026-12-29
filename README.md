@@ -52,3 +52,17 @@ flowchart TB
 ```
 
 </details>
+
+## Database Migrations (Alembic) & Docker Services
+
+`requirements.txt` includes `alembic` for schema migrations alongside `init_database.sql`:
+
+```bash
+# Apply migrations
+alembic upgrade head
+
+# Create a new migration
+alembic revision --autogenerate -m "describe_change"
+```
+
+`docker-compose.yml` defines `postgres` and `fastapi` services (`run.sh` / `kill.sh` are also available for local process management).
