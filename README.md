@@ -28,3 +28,5 @@ This financial trading application handles millions of trades, portfolio aggrega
 - As you review the system, pay particular attention to how table design, index strategy, and foreign key relationships impact both OLTP operations and analytical queries.
 - Consider how concurrency, transaction isolation, and long-running batch processes affect consistency, especially when reporting and audit trails are involved.
 - If you notice clear defects—either in schema design, async handling, or logic flows—treat them as opportunities to stabilize and improve the overall system.
+
+![async-portfolio-audit-at-scaling-abhisheksinha1506-be86 Architecture](docs/architecture.svg)
