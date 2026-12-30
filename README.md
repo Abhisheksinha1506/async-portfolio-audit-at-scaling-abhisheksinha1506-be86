@@ -1,3 +1,5 @@
+# Async Portfolio Audit (FastAPI)
+
 # Task Overview
 
 This financial trading application handles millions of trades, portfolio aggregations, and regulatory audit logs. While the FastAPI APIs are operational, the app struggles with severe database bottlenecks—portfolio queries are slow, audit retrievals time out, and nightly risk calculations overwhelm the system. All endpoints and business logic are in place; the main challenge is to optimize the Postgres schema and async DB logic for high throughput, real-time compliance, and minimal event-loop blocking.
@@ -29,7 +31,7 @@ This financial trading application handles millions of trades, portfolio aggrega
 - Consider how concurrency, transaction isolation, and long-running batch processes affect consistency, especially when reporting and audit trails are involved.
 - If you notice clear defects—either in schema design, async handling, or logic flows—treat them as opportunities to stabilize and improve the overall system.
 
-![async-portfolio-audit-at-scaling-abhisheksinha1506-be86 Architecture](docs/architecture.svg)
+![async-portfolio-audit-fastapi Architecture](docs/architecture.svg)
 
 <details>
 <summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
